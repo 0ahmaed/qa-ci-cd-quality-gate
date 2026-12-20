@@ -1,0 +1,1 @@
+console.log("Hello, TypeScript! . working from local machine");
