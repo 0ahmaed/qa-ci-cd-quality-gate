@@ -1,1 +1,1 @@
-console.log("Hello, TypeScript! . working from local machine");
+console.log("Hello, TypeScript! . working from github server");
